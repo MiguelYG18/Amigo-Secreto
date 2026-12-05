@@ -1,0 +1,2289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ideas de Regalo para Navidad · Amigo Secreto</title>
+  <meta name="description" content="Catálogo editorial de referencia para Amigo Secreto de Navidad en Perú con fotos reales, precios referenciales en soles (S/) y enlaces directos a tienda." />
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* =========================================================================
+       1. DESIGN TOKENS & BASE EDITORIAL STYLES
+       ========================================================================= */
+    :root {
+      --bg-page: #F8F9FA;
+      --bg-card: #FFFFFF;
+      --bg-studio: #F1F3F5;
+      --border-crisp: #E4E7EC;
+      --border-hover: #CBD5E1;
+      --ink-primary: #111827;
+      --ink-secondary: #4B5563;
+      --ink-muted: #6B7280;
+      --accent-red: #B91C1C;
+      --accent-red-hover: #991B1B;
+      --accent-red-soft: #FEF2F2;
+      --accent-red-border: #FECACA;
+      --offer-bg: #ECFDF5;
+      --offer-text: #047857;
+      --offer-border: #A7F3D0;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 12px;
+      --radius-pill: 9999px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-page);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+      line-height: 1.5;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    button,
+    input {
+      font-family: inherit;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* =========================================================================
+       2. LAYOUT CONTAINER
+       ========================================================================= */
+    .page-shell {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 28px 16px 64px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    @media (min-width: 640px) {
+      .page-shell {
+        padding: 40px 24px 72px;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .page-shell {
+        padding: 48px 32px 80px;
+      }
+    }
+
+    .main-content {
+      flex: 1;
+    }
+
+    /* =========================================================================
+       3. EDITORIAL HEADER & ABSOLUTE BATMAN CALLOUT
+       ========================================================================= */
+    .editorial-header {
+      border-bottom: 1px solid var(--border-crisp);
+      padding-bottom: 24px;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 640px) {
+      .editorial-header {
+        padding-bottom: 28px;
+        margin-bottom: 28px;
+      }
+    }
+
+    .eyebrow-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .eyebrow-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-red);
+    }
+
+    @media (min-width: 640px) {
+      .eyebrow-label {
+        font-size: 12px;
+      }
+    }
+
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--accent-red);
+      flex-shrink: 0;
+    }
+
+    .eyebrow-meta {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+
+    .main-title {
+      margin: 0 0 12px;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      color: var(--ink-primary);
+    }
+
+    @media (min-width: 640px) {
+      .main-title {
+        font-size: 38px;
+      }
+    }
+
+    .main-subtitle {
+      margin: 0;
+      max-width: 820px;
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: var(--ink-secondary);
+    }
+
+    @media (min-width: 640px) {
+      .main-subtitle {
+        font-size: 15.5px;
+      }
+    }
+
+    .collection-callout {
+      margin-top: 22px;
+      background-color: var(--accent-red-soft);
+      border: 1px solid var(--accent-red-border);
+      border-radius: var(--radius-lg);
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    @media (min-width: 860px) {
+      .collection-callout {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 18px 20px;
+        gap: 20px;
+      }
+    }
+
+    .collection-callout-body {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .collection-callout-title {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent-red);
+    }
+
+    .collection-callout-desc {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--ink-primary);
+    }
+
+    .btn-copy-pack {
+      align-self: flex-start;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 15px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--accent-red);
+      background-color: var(--accent-red);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.12s ease;
+    }
+
+    @media (min-width: 860px) {
+      .btn-copy-pack {
+        align-self: center;
+      }
+    }
+
+    .btn-copy-pack:hover {
+      background-color: var(--accent-red-hover);
+      border-color: var(--accent-red-hover);
+    }
+
+    .btn-copy-pack:active {
+      transform: scale(0.99);
+    }
+
+    .btn-copy-pack.is-copied {
+      background-color: var(--offer-text);
+      border-color: var(--offer-text);
+    }
+
+    /* =========================================================================
+       4. TOOLBAR: FILTER PILLS, VIEW SWITCHER & EDIT MODE TOGGLE
+       ========================================================================= */
+    .controls-bar {
+      margin-top: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    @media (min-width: 980px) {
+      .controls-bar {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .filter-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      padding: 8px 13px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-crisp);
+      background-color: var(--bg-card);
+      color: var(--ink-secondary);
+      font-size: 12.5px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+    }
+
+    .filter-btn:hover {
+      background-color: #F3F4F6;
+      border-color: var(--border-hover);
+      color: var(--ink-primary);
+    }
+
+    .filter-btn[aria-pressed="true"] {
+      background-color: var(--ink-primary);
+      border-color: var(--ink-primary);
+      color: #FFFFFF;
+    }
+
+    .right-tools {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .view-switcher {
+      display: inline-flex;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-crisp);
+      border-radius: var(--radius-md);
+      padding: 3px;
+      gap: 3px;
+    }
+
+    .view-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 11px;
+      border-radius: var(--radius-sm);
+      border: none;
+      background-color: transparent;
+      color: var(--ink-secondary);
+      font-size: 12.5px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .view-btn:hover {
+      color: var(--ink-primary);
+    }
+
+    .view-btn[aria-pressed="true"] {
+      background-color: var(--ink-primary);
+      color: #FFFFFF;
+    }
+
+    .edit-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 12px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-crisp);
+      background-color: var(--bg-card);
+      color: var(--ink-secondary);
+      font-size: 12.5px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+    }
+
+    .edit-toggle-btn:hover {
+      border-color: var(--border-hover);
+      color: var(--ink-primary);
+    }
+
+    .edit-toggle-btn[aria-pressed="true"] {
+      background-color: var(--accent-red-soft);
+      border-color: var(--accent-red-border);
+      color: var(--accent-red);
+    }
+
+    .edit-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: currentColor;
+    }
+
+    .reset-all-btn {
+      padding: 8px 12px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--accent-red-border);
+      background-color: var(--bg-card);
+      color: var(--accent-red);
+      font-size: 12.5px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .reset-all-btn:hover {
+      background-color: var(--accent-red-soft);
+    }
+
+    .edit-banner {
+      margin-top: 14px;
+      padding: 12px 16px;
+      background-color: var(--accent-red-soft);
+      border: 1px solid var(--accent-red-border);
+      border-radius: var(--radius-md);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12.5px;
+      color: var(--ink-primary);
+    }
+
+    .edit-done-btn {
+      padding: 6px 13px;
+      border-radius: var(--radius-sm);
+      border: none;
+      background-color: var(--accent-red);
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Live Tier Context Strip */
+    .tier-live-strip {
+      margin-bottom: 16px;
+      padding: 11px 16px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-crisp);
+      border-radius: var(--radius-md);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+      box-shadow: 0 1px 2px rgba(16, 24, 40, 0.03);
+    }
+
+    .tier-live-label {
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    .tier-live-desc {
+      color: var(--ink-secondary);
+    }
+
+    /* =========================================================================
+       5. CAROUSEL HEADER, STAGE & PAGINATION
+       ========================================================================= */
+    .carousel-header-bar {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-crisp);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 3px rgba(16, 24, 40, 0.04);
+    }
+
+    .progress-rail {
+      width: 100%;
+      height: 3px;
+      background-color: #F3F4F6;
+    }
+
+    .progress-fill {
+      width: 0%;
+      height: 100%;
+      background-color: var(--accent-red);
+      transition: width 80ms linear;
+    }
+
+    .carousel-bar-inner {
+      padding: 10px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .counter-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .slide-counter {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-primary);
+      background-color: var(--bg-page);
+      border: 1px solid var(--border-crisp);
+      padding: 3px 9px;
+      border-radius: var(--radius-sm);
+    }
+
+    .carousel-hint {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      display: none;
+    }
+
+    @media (min-width: 640px) {
+      .carousel-hint {
+        display: inline;
+      }
+    }
+
+    .carousel-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .autoplay-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 11px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-crisp);
+      background-color: var(--bg-card);
+      color: var(--ink-secondary);
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .autoplay-btn[aria-pressed="true"] {
+      border-color: var(--border-hover);
+      color: var(--ink-primary);
+      background-color: var(--bg-page);
+    }
+
+    .nav-arrows {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .arrow-btn {
+      width: 34px;
+      height: 34px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-crisp);
+      background-color: var(--bg-card);
+      color: var(--ink-primary);
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .arrow-btn:hover:not(:disabled) {
+      background-color: #F3F4F6;
+      border-color: var(--border-hover);
+    }
+
+    .arrow-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    .carousel-viewport {
+      overflow: hidden;
+      cursor: grab;
+      user-select: none;
+      touch-action: pan-y;
+      padding: 2px 0;
+    }
+
+    .carousel-viewport.is-dragging {
+      cursor: grabbing;
+    }
+
+    .carousel-viewport:focus-visible {
+      outline: 2px solid var(--accent-red);
+      outline-offset: 3px;
+      border-radius: var(--radius-lg);
+    }
+
+    .carousel-track {
+      display: flex;
+      align-items: stretch;
+      will-change: transform;
+    }
+
+    .carousel-slide {
+      flex-shrink: 0;
+      display: flex;
+    }
+
+    .carousel-footer-bar {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .dots-list {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .dot-btn {
+      width: 8px;
+      height: 8px;
+      padding: 0;
+      border-radius: var(--radius-pill);
+      border: none;
+      background-color: #D1D5DB;
+      cursor: pointer;
+      transition: width 0.2s ease, background-color 0.2s ease;
+    }
+
+    .dot-btn[aria-selected="true"] {
+      width: 22px;
+      background-color: var(--accent-red);
+    }
+
+    .kbd-hint {
+      margin: 0;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    /* =========================================================================
+       6. GRID VIEW & PRODUCT CARD DESIGN
+       ========================================================================= */
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 640px) {
+      .catalog-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .catalog-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .product-card {
+      width: 100%;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-crisp);
+      border-radius: var(--radius-lg);
+      box-shadow: 0 1px 3px rgba(16, 24, 40, 0.05);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .product-card:hover {
+      border-color: var(--border-hover);
+      box-shadow: 0 8px 20px -6px rgba(16, 24, 40, 0.09);
+    }
+
+    .studio-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background-color: var(--bg-studio);
+      border-bottom: 1px solid var(--border-crisp);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .studio-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background-color: var(--bg-studio);
+      padding: 14px;
+      transition: transform 0.25s ease;
+    }
+
+    .product-card:hover .studio-frame img:not(.is-fallback-art) {
+      transform: scale(1.03);
+    }
+
+    .studio-frame img.is-fallback-art {
+      padding: 0;
+    }
+
+    .badge-stack {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      right: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      pointer-events: none;
+    }
+
+    .tier-badge {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 4px 9px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      backdrop-filter: blur(4px);
+    }
+
+    .tier-galactico {
+      background-color: var(--accent-red);
+      color: #FFFFFF;
+      border-color: var(--accent-red);
+    }
+
+    .tier-god {
+      background-color: #111827;
+      color: #FFFFFF;
+      border-color: #111827;
+    }
+
+    .tier-semigod {
+      background-color: #FFFFFF;
+      color: #1F2937;
+      border-color: #D1D5DB;
+    }
+
+    .tier-normal {
+      background-color: #F3F4F6;
+      color: #374151;
+      border-color: #D1D5DB;
+    }
+
+    .deal-badge-top {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 4px 8px;
+      border-radius: var(--radius-sm);
+      background-color: var(--offer-bg);
+      color: var(--offer-text);
+      border: 1px solid var(--offer-border);
+    }
+
+    .card-body {
+      padding: 16px 18px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .store-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .store-name {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .isbn-tag {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      background-color: var(--bg-page);
+      border: 1px solid var(--border-crisp);
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+
+    .product-title {
+      margin: 0;
+      font-size: 15.5px;
+      font-weight: 600;
+      line-height: 1.38;
+      color: var(--ink-primary);
+    }
+
+    .price-row {
+      margin-top: 6px;
+      padding-top: 10px;
+      border-top: 1px solid #F3F4F6;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .price-label {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+
+    .regular-price-pill {
+      font-family: var(--font-mono);
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    .offer-pill {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--offer-text);
+      background-color: var(--offer-bg);
+      border: 1px solid var(--offer-border);
+      padding: 3px 9px;
+      border-radius: var(--radius-sm);
+    }
+
+    /* Inline Edit Panel */
+    .edit-panel {
+      margin-top: 10px;
+      padding: 12px;
+      background-color: var(--bg-page);
+      border: 1px solid var(--border-crisp);
+      border-radius: var(--radius-md);
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .edit-field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .edit-field label {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      text-transform: uppercase;
+    }
+
+    .edit-input {
+      width: 100%;
+      padding: 7px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-hover);
+      background-color: #FFFFFF;
+      font-size: 12.5px;
+      color: var(--ink-primary);
+    }
+
+    .edit-input:focus {
+      outline: 2px solid var(--accent-red);
+      border-color: transparent;
+    }
+
+    .edit-file-input {
+      font-size: 11.5px;
+      color: var(--ink-secondary);
+    }
+
+    .restore-item-btn {
+      align-self: flex-start;
+      padding: 5px 9px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--accent-red-border);
+      background-color: var(--accent-red-soft);
+      color: var(--accent-red);
+      font-size: 11.5px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    /* Card Action Buttons */
+    .card-actions {
+      padding: 12px 18px 16px;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 8px;
+    }
+
+    .btn-copy {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 12px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-crisp);
+      background-color: var(--bg-card);
+      color: var(--ink-secondary);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn-copy:hover {
+      background-color: #F3F4F6;
+      border-color: var(--border-hover);
+      color: var(--ink-primary);
+    }
+
+    .btn-copy.is-copied {
+      background-color: var(--offer-bg);
+      border-color: var(--offer-border);
+      color: var(--offer-text);
+    }
+
+    .btn-store {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--accent-red);
+      background-color: var(--accent-red);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .btn-store:hover {
+      background-color: var(--accent-red-hover);
+      border-color: var(--accent-red-hover);
+    }
+
+    /* =========================================================================
+       7. FOOTER & TOAST NOTIFICATION
+       ========================================================================= */
+    .editorial-footer {
+      margin-top: 44px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-crisp);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .editorial-footer p {
+      margin: 0;
+    }
+
+    .footer-mono {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: var(--ink-secondary);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      z-index: 9999;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 11px 16px;
+      border-radius: var(--radius-md);
+      background-color: #111827;
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 500;
+      box-shadow: 0 10px 25px -5px rgba(17, 24, 39, 0.25);
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .toast.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .toast-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: #10B981;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+
+    <!-- 1. HEADER & ABSOLUTE BATMAN COLLECTION CALLOUT -->
+    <header class="editorial-header">
+      <div class="eyebrow-row">
+        <span class="eyebrow-label">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span>CATÁLOGO DE DESEOS · AMIGO SECRETO</span>
+        </span>
+        <span class="eyebrow-meta">14 OPCIONES · PRECIOS EN SOLES (S/)</span>
+      </div>
+
+      <h1 class="main-title">Ideas de Regalo para Navidad</h1>
+
+      <p class="main-subtitle">
+        ¡Muchas gracias de antemano por el detalle, Amigo Secreto! Para ponértelo súper fácil y sin ninguna presión, armé esta lista con opciones accesibles organizadas en cuatro categorías: Galáctico (mis favoritos de colección), God (cómics y figuras clave), Semi-God (figuras y accesorios geniales) y Normal (detalles súper prácticos entre S/ 60 y S/ 69.90), todas con enlaces directos a tienda.
+      </p>
+
+      <!-- Highlighted Strip for Absolute Batman Collection -->
+      <aside class="collection-callout" aria-label="Colección Absolute Batman">
+        <div class="collection-callout-body">
+          <span class="collection-callout-title">COLECCIÓN ABSOLUTE BATMAN (3, 4 o los 5 tomos)</span>
+          <p class="collection-callout-desc">
+            Con 3 o 4 números ya soy feliz, y si cae la colección completa de los 5 tomos ¡bienvenido sea! Todos disponibles en Buscalibre Perú.
+          </p>
+        </div>
+        <button type="button" id="btn-copy-batman-pack" class="btn-copy-pack">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+            <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"></path>
+          </svg>
+          <span id="copy-pack-label">Copiar pack completo (5 tomos + enlaces)</span>
+        </button>
+      </aside>
+
+      <!-- Filter Pills, View Switcher & Edit Mode Toggle -->
+      <div class="controls-bar">
+        <nav class="filter-nav" aria-label="Filtrar opciones por nivel">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Todos (14)</button>
+          <button type="button" class="filter-btn" data-filter="galactico" aria-pressed="false">Galáctico (2)</button>
+          <button type="button" class="filter-btn" data-filter="god" aria-pressed="false">God (7)</button>
+          <button type="button" class="filter-btn" data-filter="semigod" aria-pressed="false">Semi-God (2)</button>
+          <button type="button" class="filter-btn" data-filter="normal" aria-pressed="false">Normal (3)</button>
+        </nav>
+
+        <div class="right-tools">
+          <div class="view-switcher" role="group" aria-label="Modo de visualización">
+            <button type="button" id="btn-view-carousel" class="view-btn" aria-pressed="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="5" width="6" height="14" rx="1.5"></rect>
+                <rect x="10" y="3" width="12" height="18" rx="1.5"></rect>
+              </svg>
+              <span>Carrusel</span>
+            </button>
+            <button type="button" id="btn-view-grid" class="view-btn" aria-pressed="false">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+              </svg>
+              <span>Cuadrícula</span>
+            </button>
+          </div>
+
+          <button type="button" id="btn-toggle-edit" class="edit-toggle-btn" aria-pressed="false">
+            <span class="edit-dot" aria-hidden="true"></span>
+            <span id="edit-btn-label">Editar precios / fotos</span>
+          </button>
+
+          <button type="button" id="btn-reset-all" class="reset-all-btn hidden">
+            Restaurar valores
+          </button>
+        </div>
+      </div>
+
+      <!-- Edit Mode Info Banner -->
+      <div id="edit-banner" class="edit-banner hidden">
+        <span>
+          <strong>Modo edición activo:</strong> Ajusta cualquier precio en soles, pega una URL de imagen o sube una fotografía desde tu dispositivo.
+        </span>
+        <button type="button" id="btn-close-edit" class="edit-done-btn">Listo</button>
+      </div>
+    </header>
+
+    <!-- 2. MAIN CONTENT: CAROUSEL OR GRID -->
+    <main class="main-content">
+
+      <!-- Live Tier Banner -->
+      <div id="tier-live-strip" class="tier-live-strip" aria-live="polite">
+        <span id="tier-live-label" class="tier-live-label">Catálogo Completo (14 artículos)</span>
+        <span id="tier-live-desc" class="tier-live-desc">Todos los niveles ordenados de favoritos de colección a detalles prácticos entre S/ 60.00 y S/ 69.90.</span>
+      </div>
+
+      <!-- CAROUSEL VIEW (DEFAULT) -->
+      <section id="carousel-section" aria-label="Carrusel de opciones de regalo">
+        <div class="carousel-header-bar">
+          <div class="progress-rail">
+            <div id="autoplay-progress" class="progress-fill"></div>
+          </div>
+          <div class="carousel-bar-inner">
+            <div class="counter-group">
+              <span id="slide-counter" class="slide-counter">01 / 14</span>
+              <span class="carousel-hint">Arrastra las tarjetas, usa las flechas o activa Auto-play</span>
+            </div>
+
+            <div class="carousel-actions">
+              <button type="button" id="btn-autoplay" class="autoplay-btn" aria-pressed="true" title="Pausar o reanudar avance automático">
+                <span id="autoplay-icon" aria-hidden="true">❚❚</span>
+                <span>Auto-play</span>
+              </button>
+
+              <div class="nav-arrows">
+                <button type="button" id="btn-prev" class="arrow-btn" aria-label="Tarjeta anterior">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+                  </svg>
+                </button>
+                <button type="button" id="btn-next" class="arrow-btn" aria-label="Tarjeta siguiente">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-stage">
+          <div id="carousel-viewport" class="carousel-viewport" tabindex="0" role="region" aria-roledescription="carrusel" aria-label="Productos sugeridos">
+            <div id="carousel-track" class="carousel-track">
+              <!-- Slides rendered immediately by script -->
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-footer-bar">
+          <div id="carousel-dots" class="dots-list" role="tablist" aria-label="Paginación del carrusel">
+            <!-- Dots rendered immediately by script -->
+          </div>
+          <p class="kbd-hint">Teclas ← → o deslizamiento táctil</p>
+        </div>
+      </section>
+
+      <!-- GRID VIEW -->
+      <section id="grid-section" class="hidden" aria-label="Cuadrícula completa de regalos">
+        <div id="catalog-grid" class="catalog-grid">
+          <!-- Cards rendered immediately by script -->
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 3. EDITORIAL FOOTER -->
+    <footer class="editorial-footer">
+      <p>
+        Precios referenciales en soles peruanos (S/). Sujetos a disponibilidad vigente en cada tienda.
+      </p>
+      <p class="footer-mono">NAVIDAD · AMIGO SECRETO</p>
+    </footer>
+
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    <span class="toast-dot" aria-hidden="true"></span>
+    <span id="toast-text">Copiado al portapapeles</span>
+  </div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = 'wishlist_catalog_v6';
+
+      const TIER_META = {
+        all: {
+          title: 'Catálogo Completo (14 artículos)',
+          desc: 'Todos los niveles ordenados de favoritos de colección a detalles prácticos entre S/ 60.00 y S/ 69.90.'
+        },
+        galactico: {
+          title: 'Nivel Galáctico (2 artículos)',
+          desc: 'Mis favoritos de colección — figuras articuladas de One Piece y Marvel Legends.'
+        },
+        god: {
+          title: 'Nivel God (7 artículos)',
+          desc: 'Cómics Absolute Batman (#02 al #06) y figuras clave de One Piece y Spider-Man.'
+        },
+        semigod: {
+          title: 'Nivel Semi-God (2 artículos)',
+          desc: 'Figuras y accesorios geniales en oferta por menos de S/ 100.'
+        },
+        normal: {
+          title: 'Nivel Normal (3 artículos)',
+          desc: 'Detalles súper prácticos y coleccionables entre S/ 60.00 y S/ 69.90.'
+        }
+      };
+
+      // =========================================================================
+      // 1. EXACT 14-ITEM CATALOG DATA
+      // =========================================================================
+      const CATALOG_ITEMS = [
+        // --- CATEGORÍA GALÁCTICO (2 productos) ---
+        {
+          id: 'luffy-romance-dawn',
+          tierKey: 'galactico',
+          tier: 'Galáctico',
+          name: 'S.H.Figuarts One Piece - Monkey D. Luffy (Romance Dawn)',
+          price: 'S/ 176.90',
+          dealBadge: '',
+          isbn: '',
+          store: 'Falabella Perú',
+          url: 'https://www.falabella.com.pe/falabella-pe/product/128857980/Figura-de-Accion-One-Piece-SH-Figuarts-Monkey-D-Luffy/128857981',
+          image: 'https://media.falabella.com/falabellaPE/128857981_03/w=1200,h=1200,fit=pad'
+        },
+        {
+          id: 'wolverine-brown-suit',
+          tierKey: 'galactico',
+          tier: 'Galáctico',
+          name: 'Marvel Legends Deadpool & Wolverine - Wolverine (Brown Suit)',
+          price: 'S/ 99.90',
+          dealBadge: 'BUEN PRECIO',
+          isbn: '',
+          store: 'Seven Figuarts Perú',
+          url: 'https://sevenfiguarts.com.pe/figuras/marvel-legends-deadpool-wolverine-wolverine-brown-suit/',
+          image: 'https://sevenfiguarts.com.pe/wp-content/uploads/2026/04/Marvel-Legends-Wolverine-Brown-Suit.-P1-1.png'
+        },
+
+        // --- CATEGORÍA GOD (7 productos) ---
+        {
+          id: 'banpresto-luffy-gear5',
+          tierKey: 'god',
+          tier: 'God',
+          name: 'BANPRESTO One Piece King Of Artist - Monkey D. Luffy Gear 5',
+          price: 'S/ 130.00',
+          dealBadge: 'EN OFERTA',
+          isbn: '',
+          store: 'Falabella Perú',
+          url: 'https://www.falabella.com.pe/falabella-pe/search?Ntt=144988026',
+          image: 'https://media.falabella.com/falabellaPE/144988026_01/w=1200,h=1200,fit=pad'
+        },
+        {
+          id: 'dark-avengers-spiderman',
+          tierKey: 'god',
+          tier: 'God',
+          name: 'Figura De Acción Marvel Legends Series Dark Avengers Spider-Man',
+          price: 'S/ 97.80',
+          dealBadge: 'EN OFERTA',
+          isbn: '',
+          store: 'Tai Loy Perú',
+          url: 'https://www.tailoy.com.pe/figura-de-accion-marvel-legends-series-dark-avengers-spiderman-54587004.html',
+          image: 'https://production-tailoy-repo-magento-statics.s3.amazonaws.com/imagenes/872x872/productos/i/f/i/figura-de-accion-marvel-legends-series-dark-avengers-spiderman-54587004-default-1.jpg'
+        },
+        {
+          id: 'absolute-batman-02',
+          tierKey: 'god',
+          tier: 'God',
+          name: 'Absolute Batman #02 (Cómic)',
+          price: 'S/ 37.58',
+          dealBadge: '',
+          isbn: '9786076386774',
+          store: 'Buscalibre Perú',
+          url: 'https://www.buscalibre.pe/libro-absolute-batman-02/9786076386774/p/64736956',
+          image: 'https://images.cdn2.buscalibre.com/fit-in/660x660/da/91/da91ae776be25fba055aaeba32076e5e.jpg'
+        },
+        {
+          id: 'absolute-batman-03',
+          tierKey: 'god',
+          tier: 'God',
+          name: 'Absolute Batman #03 (Cómic)',
+          price: 'S/ 37.58',
+          dealBadge: '',
+          isbn: '9786076387375',
+          store: 'Buscalibre Perú',
+          url: 'https://www.buscalibre.pe/libro-absolute-batman-03/9786076387375/p/64839811',
+          image: 'https://images.cdn1.buscalibre.com/fit-in/660x660/aa/03/aa0386954861ea0b8a614c489d12a4dc.jpg'
+        },
+        {
+          id: 'absolute-batman-04',
+          tierKey: 'god',
+          tier: 'God',
+          name: 'Absolute Batman #04 (Cómic)',
+          price: 'S/ 24.30',
+          dealBadge: 'EN OFERTA',
+          isbn: '9786076387764',
+          store: 'Buscalibre Perú',
+          url: 'https://www.buscalibre.pe/libro-absolute-batman-04/9786076387764/p/65747070',
+          image: 'https://images.cdn2.buscalibre.com/fit-in/660x660/b3/2f/b32fc48a68fd8407233d92fd1f9fdf64.jpg'
+        },
+        {
+          id: 'absolute-batman-05',
+          tierKey: 'god',
+          tier: 'God',
+          name: 'Absolute Batman #05 (Cómic)',
+          price: 'S/ 37.58',
+          dealBadge: '',
+          isbn: '9786076388853',
+          store: 'Buscalibre Perú',
+          url: 'https://www.buscalibre.pe/libro-absolute-batman-05/9786076388853/p/65805317',
+          image: 'https://images.cdn3.buscalibre.com/fit-in/660x660/74/48/74488d14e258bd86129747b77edb314e.jpg'
+        },
+        {
+          id: 'absolute-batman-06',
+          tierKey: 'god',
+          tier: 'God',
+          name: 'Absolute Batman #06 (Cómic)',
+          price: 'S/ 37.58',
+          dealBadge: '',
+          isbn: '9786076389553',
+          store: 'Buscalibre Perú',
+          url: 'https://www.buscalibre.com.pe/libro-absolute-batman-6/9786076389553/p/66875192',
+          image: 'https://images.cdn2.buscalibre.com/fit-in/660x660/e8/64/e8649bc3ce84c34578ef7d1a99fff29e.jpg'
+        },
+
+        // --- CATEGORÍA SEMI-GOD (2 productos) ---
+        {
+          id: 'banpresto-zoro-battle-record',
+          tierKey: 'semigod',
+          tier: 'Semi-God',
+          name: 'BANPRESTO Zoro One Piece - Figura Battle Record Collection',
+          price: 'S/ 99.90',
+          dealBadge: 'EN OFERTA',
+          isbn: '',
+          store: 'Falabella Perú',
+          url: 'https://www.falabella.com.pe/falabella-pe/product/156006835/zoro-figura-battle-record-collection/156006836',
+          image: 'https://media.falabella.com/falabellaPE/156006836_01/w=1200,h=1200,fit=pad'
+        },
+        {
+          id: 'ps5-charging-station',
+          tierKey: 'semigod',
+          tier: 'Semi-God',
+          name: 'PS5 Estación de Carga DualSense - Charging Station',
+          price: 'S/ 99.00',
+          dealBadge: 'EN OFERTA',
+          isbn: '',
+          store: 'Falabella Perú',
+          url: 'https://www.falabella.com.pe/falabella-pe/product/134014754/PS5-Estacin-de-carga-Dualsense---Charging-station/134014755',
+          image: 'https://media.falabella.com/falabellaPE/134014755_01/w=1200,h=1200,fit=pad'
+        },
+
+        // --- CATEGORÍA NORMAL (3 productos) ---
+        {
+          id: 'funko-pop-cyclops-doomsday',
+          tierKey: 'normal',
+          tier: 'Normal',
+          name: 'Figura Funko Pop! Cyclops - Doomsday (#90475)',
+          price: 'S/ 69.90',
+          dealBadge: '',
+          isbn: '',
+          store: 'Tai Loy Perú',
+          url: 'https://www.tailoy.com.pe/funko-pop-cyclops-doomsday-90475-58567.html',
+          image: 'https://production-tailoy-repo-magento-statics.s3.amazonaws.com/imagenes/872x872/productos/i/f/u/funko-pop-cyclops-doomsday-90475-58567-default-1.jpg'
+        },
+        {
+          id: 'funko-pop-doctor-doom-doomsday',
+          tierKey: 'normal',
+          tier: 'Normal',
+          name: 'Figura Funko Pop! Doctor Doom - Doomsday',
+          price: 'S/ 69.90',
+          dealBadge: '',
+          isbn: '',
+          store: 'Tai Loy Perú',
+          url: 'https://www.tailoy.com.pe/funko-pop-doctor-doom-doomsday-58565.html',
+          image: 'https://production-tailoy-repo-magento-statics.s3.amazonaws.com/imagenes/872x872/productos/i/f/u/funko-pop-doctor-doom-doomsday-58565-default-1.jpg'
+        },
+        {
+          id: 'cooler-ps5-standard-digital',
+          tierKey: 'normal',
+          tier: 'Normal',
+          name: 'Cooler para PS5 Estándar y Digital - Refrigeración (Blanco)',
+          price: 'S/ 60.00',
+          dealBadge: '',
+          isbn: '',
+          store: 'Coolbox Perú',
+          url: 'https://www.coolbox.pe/cooler-para-ps5-standard-y-digital-refrigeracion-28953/p',
+          image: 'https://coolboxpe.vtexassets.com/arquivos/ids/315465-1200-1200?v=638766355057800000&width=1200&height=1200&aspect=true'
+        }
+      ];
+
+      // =========================================================================
+      // 2. EDITORIAL CANVAS FALLBACK CARD (4:3) ON IMAGE ERROR
+      // =========================================================================
+      const fallbackCache = {};
+
+      function wrapCanvasText(ctx, text, maxWidth) {
+        const words = String(text).split(' ');
+        const lines = [];
+        let currentLine = '';
+
+        for (let i = 0; i < words.length; i++) {
+          const testLine = currentLine ? currentLine + ' ' + words[i] : words[i];
+          if (ctx.measureText(testLine).width > maxWidth && currentLine) {
+            lines.push(currentLine);
+            currentLine = words[i];
+          } else {
+            currentLine = testLine;
+          }
+        }
+        if (currentLine) lines.push(currentLine);
+        return lines.slice(0, 3);
+      }
+
+      function generateEditorialFallbackDataUrl(item) {
+        if (fallbackCache[item.id]) {
+          return fallbackCache[item.id];
+        }
+
+        const canvas = document.createElement('canvas');
+        canvas.width = 800;
+        canvas.height = 600;
+        const ctx = canvas.getContext('2d');
+
+        // Studio backdrop #F1F3F5
+        ctx.fillStyle = '#F1F3F5';
+        ctx.fillRect(0, 0, 800, 600);
+
+        // Crisp inner editorial card
+        ctx.fillStyle = '#FFFFFF';
+        ctx.strokeStyle = '#E4E7EC';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.roundRect(70, 65, 660, 470, 16);
+        ctx.fill();
+        ctx.stroke();
+
+        // Top red accent bar
+        ctx.fillStyle = '#B91C1C';
+        ctx.fillRect(70, 65, 660, 8);
+
+        // Category pill label
+        ctx.fillStyle = '#B91C1C';
+        ctx.font = '700 18px "JetBrains Mono", monospace';
+        ctx.textAlign = 'center';
+        ctx.fillText('CATEGORÍA · ' + item.tier.toUpperCase(), 400, 145);
+
+        // Product Title (wrapped cleanly)
+        ctx.fillStyle = '#111827';
+        ctx.font = '700 28px "Inter", sans-serif';
+        const lines = wrapCanvasText(ctx, item.name, 560);
+        const startY = 235 - (lines.length - 1) * 18;
+        lines.forEach((line, idx) => {
+          ctx.fillText(line, 400, startY + idx * 40);
+        });
+
+        // Store & Price footer
+        ctx.fillStyle = '#4B5563';
+        ctx.font = '600 18px "JetBrains Mono", monospace';
+        ctx.fillText(item.store.toUpperCase() + ' · ' + item.price, 400, 425);
+
+        ctx.fillStyle = '#9CA3AF';
+        ctx.font = '500 14px "JetBrains Mono", monospace';
+        ctx.fillText('IMAGEN REFERENCIAL · VER DETALLE EN TIENDA', 400, 480);
+
+        const dataUrl = canvas.toDataURL('image/png');
+        fallbackCache[item.id] = dataUrl;
+        return dataUrl;
+      }
+
+      window.handleCatalogImgError = function (imgEl, itemId) {
+        const item = CATALOG_ITEMS.find((entry) => entry.id === itemId);
+        if (!item) return;
+        imgEl.onerror = null;
+        imgEl.src = generateEditorialFallbackDataUrl(item);
+        imgEl.classList.add('is-fallback-art');
+      };
+
+      // =========================================================================
+      // 3. SAFE LOCALSTORAGE & STATE
+      // =========================================================================
+      function loadOverrides() {
+        try {
+          const raw = window.localStorage ? window.localStorage.getItem(STORAGE_KEY) : null;
+          return raw ? JSON.parse(raw) : {};
+        } catch (err) {
+          return {};
+        }
+      }
+
+      function saveOverrides(data) {
+        try {
+          if (window.localStorage) {
+            window.localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+          }
+        } catch (err) {
+          // Ignore storage restrictions in sandboxed iframes
+        }
+      }
+
+      function clearOverrides() {
+        try {
+          if (window.localStorage) {
+            window.localStorage.removeItem(STORAGE_KEY);
+          }
+        } catch (err) {
+          // Ignore storage restrictions
+        }
+      }
+
+      let overrides = loadOverrides();
+      let activeFilter = 'all';
+      let viewMode = 'carousel';
+      let isEditMode = false;
+
+      // Carousel state
+      let currentIndex = 0;
+      let visibleCount = getVisibleCount();
+      let slideWidth = 340;
+      const SLIDE_GAP = 20;
+
+      // Auto-play state
+      let isAutoplay = true;
+      let isPausedByHoverOrDrag = false;
+      const AUTOPLAY_INTERVAL_MS = 4800;
+      let autoplayElapsedMs = 0;
+      let lastTickTime = null;
+
+      // Pointer drag state
+      let isDragging = false;
+      let hasMovedDuringDrag = false;
+      let dragStartX = 0;
+      let dragStartTranslate = 0;
+      let currentTranslate = 0;
+      let lastPointerX = 0;
+      let lastPointerTime = 0;
+      let pointerVelocityX = 0;
+
+      function normalizePriceDisplay(rawPrice) {
+        const trimmed = String(rawPrice || '').trim();
+        if (!trimmed) return 'S/ —';
+        return /^s\//i.test(trimmed) ? trimmed : 'S/ ' + trimmed;
+      }
+
+      function getEffectiveItem(item) {
+        const custom = overrides[item.id] || {};
+        const rawImage = custom.customImage !== undefined ? custom.customImage : item.image;
+        const usesFallback = !rawImage;
+        const resolvedPrice = custom.price !== undefined ? normalizePriceDisplay(custom.price) : item.price;
+
+        return {
+          ...item,
+          price: resolvedPrice,
+          imageSrc: usesFallback ? generateEditorialFallbackDataUrl(item) : rawImage,
+          usesFallback: usesFallback,
+          hasCustomImage: Boolean(custom.customImage)
+        };
+      }
+
+      function getFilteredItems() {
+        return CATALOG_ITEMS
+          .filter((item) => activeFilter === 'all' || item.tierKey === activeFilter)
+          .map(getEffectiveItem);
+      }
+
+      function getVisibleCount() {
+        const w = window.innerWidth || 1024;
+        if (w >= 1024) return 3;
+        if (w >= 640) return 2;
+        return 1;
+      }
+
+      function escapeHtml(value) {
+        return String(value)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function getTierClass(tierKey) {
+        if (tierKey === 'galactico') return 'tier-galactico';
+        if (tierKey === 'god') return 'tier-god';
+        if (tierKey === 'semigod') return 'tier-semigod';
+        return 'tier-normal';
+      }
+
+      // =========================================================================
+      // 4. CARD TEMPLATE
+      // =========================================================================
+      function renderCardHtml(item) {
+        const safeId = escapeHtml(item.id);
+        const safeName = escapeHtml(item.name);
+        const safeStore = escapeHtml(item.store);
+        const safeUrl = escapeHtml(item.url);
+        const safePrice = escapeHtml(item.price);
+        const safeImg = escapeHtml(item.imageSrc);
+        const tierClass = getTierClass(item.tierKey);
+
+        const topDealHtml = item.dealBadge
+          ? `<span class="deal-badge-top">${escapeHtml(item.dealBadge)}</span>`
+          : '';
+
+        const isbnHtml = item.isbn
+          ? `<span class="isbn-tag">ISBN ${escapeHtml(item.isbn)}</span>`
+          : '';
+
+        const priceHtml = item.dealBadge
+          ? `<span class="offer-pill">${safePrice} · ${escapeHtml(item.dealBadge)}</span>`
+          : `<span class="regular-price-pill">${safePrice}</span>`;
+
+        return `
+          <article class="product-card">
+            <div>
+              <!-- 4:3 Studio Frame -->
+              <div class="studio-frame">
+                <img
+                  src="${safeImg}"
+                  alt="${safeName}"
+                  draggable="false"
+                  class="${item.usesFallback ? 'is-fallback-art' : ''}"
+                  onerror="window.handleCatalogImgError(this, '${safeId}')"
+                />
+                <div class="badge-stack">
+                  <span class="tier-badge ${tierClass}">${escapeHtml(item.tier)}</span>
+                  ${topDealHtml}
+                </div>
+              </div>
+
+              <!-- Card Content -->
+              <div class="card-body">
+                <div class="store-row">
+                  <span class="store-name">${safeStore}</span>
+                  ${isbnHtml}
+                </div>
+
+                <h2 class="product-title">${safeName}</h2>
+
+                <div class="price-row">
+                  <span class="price-label">Referencia</span>
+                  ${priceHtml}
+                </div>
+
+                <!-- Inline Edit Panel -->
+                ${isEditMode ? `
+                  <div class="edit-panel">
+                    <div class="edit-field">
+                      <label for="edit-price-${safeId}-${viewMode}">Precio (S/)</label>
+                      <input
+                        id="edit-price-${safeId}-${viewMode}"
+                        type="text"
+                        class="edit-input"
+                        value="${safePrice}"
+                        data-edit-price="${safeId}"
+                      />
+                    </div>
+
+                    <div class="edit-field">
+                      <label for="edit-file-${safeId}-${viewMode}">Subir foto desde dispositivo</label>
+                      <input
+                        id="edit-file-${safeId}-${viewMode}"
+                        type="file"
+                        accept="image/*"
+                        class="edit-file-input"
+                        data-edit-file="${safeId}"
+                      />
+                    </div>
+
+                    <div class="edit-field">
+                      <label for="edit-url-${safeId}-${viewMode}">O pegar URL de imagen</label>
+                      <input
+                        id="edit-url-${safeId}-${viewMode}"
+                        type="url"
+                        class="edit-input"
+                        placeholder="https://..."
+                        value="${item.hasCustomImage && !item.imageSrc.startsWith('data:') ? safeImg : ''}"
+                        data-edit-url="${safeId}"
+                      />
+                    </div>
+
+                    ${item.hasCustomImage ? `
+                      <button type="button" class="restore-item-btn" data-restore-item="${safeId}">
+                        Restaurar imagen original
+                      </button>
+                    ` : ''}
+                  </div>
+                ` : ''}
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="card-actions">
+              <button
+                type="button"
+                class="btn-copy"
+                data-copy-name="${safeName}"
+                data-copy-price="${safePrice}"
+                data-copy-url="${safeUrl}"
+                title="Copiar nombre, precio y enlace"
+              >
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                  <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"></path>
+                </svg>
+                <span>Copiar</span>
+              </button>
+
+              <a
+                href="${safeUrl}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-store"
+              >
+                <span>Ver en tienda</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+        `;
+      }
+
+      // =========================================================================
+      // 5. RENDERING & CAROUSEL GEOMETRY
+      // =========================================================================
+      const carouselViewport = document.getElementById('carousel-viewport');
+      const carouselTrack = document.getElementById('carousel-track');
+      const carouselDots = document.getElementById('carousel-dots');
+      const slideCounter = document.getElementById('slide-counter');
+      const btnPrev = document.getElementById('btn-prev');
+      const btnNext = document.getElementById('btn-next');
+      const catalogGrid = document.getElementById('catalog-grid');
+
+      function renderCatalog() {
+        const items = getFilteredItems();
+        visibleCount = getVisibleCount();
+
+        if (carouselTrack) {
+          carouselTrack.innerHTML = items.map((item) => `
+            <div class="carousel-slide">
+              ${renderCardHtml(item)}
+            </div>
+          `).join('');
+        }
+
+        if (catalogGrid) {
+          catalogGrid.innerHTML = items.map((item) => renderCardHtml(item)).join('');
+        }
+
+        const maxIndex = Math.max(0, items.length - visibleCount);
+        if (currentIndex > maxIndex) {
+          currentIndex = maxIndex;
+        }
+
+        updateCarouselGeometry(false);
+        bindCardEvents();
+      }
+
+      function updateCarouselGeometry(animate) {
+        if (!carouselViewport || !carouselTrack) return;
+
+        const items = getFilteredItems();
+        visibleCount = getVisibleCount();
+
+        const viewportWidth = carouselViewport.clientWidth || 960;
+        const gap = viewportWidth < 640 ? 16 : SLIDE_GAP;
+        slideWidth = Math.max(240, (viewportWidth - gap * (visibleCount - 1)) / visibleCount);
+
+        carouselTrack.style.gap = gap + 'px';
+        const slides = carouselTrack.querySelectorAll('.carousel-slide');
+        slides.forEach((slide) => {
+          slide.style.width = slideWidth + 'px';
+        });
+
+        const maxIndex = Math.max(0, items.length - visibleCount);
+        currentIndex = Math.max(0, Math.min(currentIndex, maxIndex));
+        currentTranslate = -currentIndex * (slideWidth + gap);
+
+        carouselTrack.style.transition = animate
+          ? 'transform 450ms cubic-bezier(0.22, 1, 0.36, 1)'
+          : 'none';
+        carouselTrack.style.transform = 'translate3d(' + currentTranslate + 'px, 0, 0)';
+
+        renderPaginationDots(maxIndex);
+        updateCarouselControls(items.length, maxIndex);
+      }
+
+      function renderPaginationDots(maxIndex) {
+        if (!carouselDots) return;
+        const stopCount = maxIndex + 1;
+        let html = '';
+
+        for (let i = 0; i < stopCount; i++) {
+          const selected = i === currentIndex;
+          html += `
+            <button
+              type="button"
+              role="tab"
+              class="dot-btn"
+              aria-selected="${selected ? 'true' : 'false'}"
+              aria-label="Ir a posición ${i + 1} de ${stopCount}"
+              data-dot-idx="${i}"
+            ></button>
+          `;
+        }
+
+        carouselDots.innerHTML = html;
+        carouselDots.querySelectorAll('.dot-btn').forEach((dot) => {
+          dot.addEventListener('click', () => {
+            const idx = Number(dot.getAttribute('data-dot-idx'));
+            goToSlide(idx, true);
+          });
+        });
+      }
+
+      function updateCarouselControls(totalItems, maxIndex) {
+        const currentLabel = String(Math.min(currentIndex + 1, totalItems)).padStart(2, '0');
+        const totalLabel = String(totalItems).padStart(2, '0');
+
+        if (slideCounter) {
+          slideCounter.textContent = currentLabel + ' / ' + totalLabel;
+        }
+        if (btnPrev) {
+          btnPrev.disabled = currentIndex <= 0;
+        }
+        if (btnNext) {
+          btnNext.disabled = currentIndex >= maxIndex;
+        }
+      }
+
+      function goToSlide(targetIdx, resetProgress) {
+        const items = getFilteredItems();
+        const maxIndex = Math.max(0, items.length - visibleCount);
+        currentIndex = Math.max(0, Math.min(targetIdx, maxIndex));
+        if (resetProgress) {
+          autoplayElapsedMs = 0;
+        }
+        updateCarouselGeometry(true);
+      }
+
+      // =========================================================================
+      // 6. TOUCH & MOUSE DRAG-TO-SWIPE
+      // =========================================================================
+      if (carouselViewport) {
+        carouselViewport.addEventListener('pointerdown', (e) => {
+          if (e.button !== 0 && e.pointerType === 'mouse') return;
+          if (e.target.closest('button, a, input, label')) return;
+
+          isDragging = true;
+          hasMovedDuringDrag = false;
+          isPausedByHoverOrDrag = true;
+          dragStartX = e.clientX;
+          lastPointerX = e.clientX;
+          lastPointerTime = performance.now();
+          pointerVelocityX = 0;
+          dragStartTranslate = currentTranslate;
+
+          carouselViewport.classList.add('is-dragging');
+          carouselTrack.style.transition = 'none';
+          try {
+            carouselViewport.setPointerCapture(e.pointerId);
+          } catch (err) {
+            // Ignore pointer capture error
+          }
+        });
+
+        carouselViewport.addEventListener('pointermove', (e) => {
+          if (!isDragging) return;
+
+          const now = performance.now();
+          const dx = e.clientX - dragStartX;
+          if (Math.abs(dx) > 6) {
+            hasMovedDuringDrag = true;
+          }
+
+          const dt = Math.max(1, now - lastPointerTime);
+          pointerVelocityX = (e.clientX - lastPointerX) / dt;
+          lastPointerX = e.clientX;
+          lastPointerTime = now;
+
+          const items = getFilteredItems();
+          const gap = (carouselViewport.clientWidth || 960) < 640 ? 16 : SLIDE_GAP;
+          const maxIndex = Math.max(0, items.length - visibleCount);
+          const minTranslate = -maxIndex * (slideWidth + gap);
+
+          let nextTranslate = dragStartTranslate + dx;
+          if (nextTranslate > 0) {
+            nextTranslate = nextTranslate * 0.25;
+          } else if (nextTranslate < minTranslate) {
+            nextTranslate = minTranslate + (nextTranslate - minTranslate) * 0.25;
+          }
+
+          currentTranslate = nextTranslate;
+          carouselTrack.style.transform = 'translate3d(' + currentTranslate + 'px, 0, 0)';
+        });
+
+        function handlePointerEnd(e) {
+          if (!isDragging) return;
+          isDragging = false;
+          carouselViewport.classList.remove('is-dragging');
+
+          try {
+            if (e && carouselViewport.hasPointerCapture && carouselViewport.hasPointerCapture(e.pointerId)) {
+              carouselViewport.releasePointerCapture(e.pointerId);
+            }
+          } catch (err) {
+            // Ignore pointer release error
+          }
+
+          const items = getFilteredItems();
+          const gap = (carouselViewport.clientWidth || 960) < 640 ? 16 : SLIDE_GAP;
+          const step = slideWidth + gap;
+          const maxIndex = Math.max(0, items.length - visibleCount);
+
+          const projected = currentTranslate + pointerVelocityX * 140;
+          const snappedIndex = Math.round(-projected / step);
+          currentIndex = Math.max(0, Math.min(snappedIndex, maxIndex));
+          autoplayElapsedMs = 0;
+
+          updateCarouselGeometry(true);
+
+          setTimeout(() => {
+            hasMovedDuringDrag = false;
+            isPausedByHoverOrDrag = false;
+          }, 80);
+        }
+
+        carouselViewport.addEventListener('pointerup', handlePointerEnd);
+        carouselViewport.addEventListener('pointercancel', handlePointerEnd);
+
+        carouselViewport.addEventListener('click', (e) => {
+          if (hasMovedDuringDrag) {
+            e.preventDefault();
+            e.stopPropagation();
+          }
+        }, true);
+
+        carouselViewport.addEventListener('mouseenter', () => {
+          isPausedByHoverOrDrag = true;
+        });
+
+        carouselViewport.addEventListener('mouseleave', () => {
+          if (!isDragging) {
+            isPausedByHoverOrDrag = false;
+          }
+        });
+      }
+
+      if (btnPrev) btnPrev.addEventListener('click', () => goToSlide(currentIndex - 1, true));
+      if (btnNext) btnNext.addEventListener('click', () => goToSlide(currentIndex + 1, true));
+
+      window.addEventListener('keydown', (e) => {
+        if (viewMode !== 'carousel') return;
+        const activeTag = document.activeElement && document.activeElement.tagName;
+        if (activeTag === 'INPUT' || activeTag === 'TEXTAREA') return;
+
+        if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          goToSlide(currentIndex - 1, true);
+        } else if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          goToSlide(currentIndex + 1, true);
+        }
+      });
+
+      // =========================================================================
+      // 7. AUTO-PLAY LOOP
+      // =========================================================================
+      const btnAutoplay = document.getElementById('btn-autoplay');
+      const autoplayIcon = document.getElementById('autoplay-icon');
+      const autoplayProgress = document.getElementById('autoplay-progress');
+
+      if (btnAutoplay) {
+        btnAutoplay.addEventListener('click', () => {
+          isAutoplay = !isAutoplay;
+          autoplayElapsedMs = 0;
+          lastTickTime = performance.now();
+          btnAutoplay.setAttribute('aria-pressed', isAutoplay ? 'true' : 'false');
+          if (autoplayIcon) {
+            autoplayIcon.textContent = isAutoplay ? '❚❚' : '▶';
+          }
+          if (!isAutoplay && autoplayProgress) {
+            autoplayProgress.style.width = '0%';
+          }
+        });
+      }
+
+      function runAutoplayLoop(now) {
+        if (lastTickTime === null) {
+          lastTickTime = now;
+        }
+        const dt = now - lastTickTime;
+        lastTickTime = now;
+
+        const items = getFilteredItems();
+        const maxIndex = Math.max(0, items.length - visibleCount);
+
+        if (
+          viewMode === 'carousel' &&
+          isAutoplay &&
+          !isPausedByHoverOrDrag &&
+          !isEditMode &&
+          maxIndex > 0 &&
+          !document.hidden
+        ) {
+          autoplayElapsedMs += dt;
+          const progressPct = Math.min(100, (autoplayElapsedMs / AUTOPLAY_INTERVAL_MS) * 100);
+          if (autoplayProgress) {
+            autoplayProgress.style.width = progressPct + '%';
+          }
+
+          if (autoplayElapsedMs >= AUTOPLAY_INTERVAL_MS) {
+            autoplayElapsedMs = 0;
+            const nextIdx = currentIndex >= maxIndex ? 0 : currentIndex + 1;
+            goToSlide(nextIdx, true);
+          }
+        }
+
+        window.requestAnimationFrame(runAutoplayLoop);
+      }
+
+      window.requestAnimationFrame(runAutoplayLoop);
+
+      // =========================================================================
+      // 8. FILTER PILLS, BATMAN PACK COPY, VIEW SWITCHER & EDIT MODE
+      // =========================================================================
+      const tierLiveLabel = document.getElementById('tier-live-label');
+      const tierLiveDesc = document.getElementById('tier-live-desc');
+
+      function updateTierLiveBanner(filterKey) {
+        const meta = TIER_META[filterKey] || TIER_META.all;
+        if (tierLiveLabel) tierLiveLabel.textContent = meta.title;
+        if (tierLiveDesc) tierLiveDesc.textContent = meta.desc;
+      }
+
+      const filterButtons = document.querySelectorAll('.filter-btn');
+      filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeFilter = btn.getAttribute('data-filter') || 'all';
+          currentIndex = 0;
+          autoplayElapsedMs = 0;
+
+          filterButtons.forEach((b) => {
+            b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+          });
+
+          updateTierLiveBanner(activeFilter);
+          renderCatalog();
+        });
+      });
+
+      function copyToClipboardFallback(text) {
+        const textarea = document.createElement('textarea');
+        textarea.value = text;
+        textarea.setAttribute('readonly', '');
+        textarea.style.position = 'fixed';
+        textarea.style.left = '-9999px';
+        document.body.appendChild(textarea);
+        textarea.select();
+        let ok = false;
+        try {
+          ok = document.execCommand('copy');
+        } catch (err) {
+          ok = false;
+        }
+        document.body.removeChild(textarea);
+        return ok;
+      }
+
+      const btnCopyBatmanPack = document.getElementById('btn-copy-batman-pack');
+      const copyPackLabel = document.getElementById('copy-pack-label');
+
+      if (btnCopyBatmanPack) {
+        btnCopyBatmanPack.addEventListener('click', () => {
+          const batmanVolumes = CATALOG_ITEMS
+            .filter((item) => item.id.startsWith('absolute-batman-'))
+            .map(getEffectiveItem);
+
+          const lines = [
+            'COLECCIÓN ABSOLUTE BATMAN (3, 4 o los 5 tomos en Buscalibre Perú):',
+            ...batmanVolumes.map((vol, idx) => (idx + 1) + '. ' + vol.name + ' (' + vol.price + ') — ' + vol.url)
+          ];
+
+          copyToClipboardFallback(lines.join('\n'));
+
+          const prevLabel = copyPackLabel ? copyPackLabel.textContent : 'Copiar pack completo (5 tomos + enlaces)';
+          if (copyPackLabel) copyPackLabel.textContent = '¡Pack copiado al portapapeles!';
+          btnCopyBatmanPack.classList.add('is-copied');
+          showToast('Pack completo de Absolute Batman (5 tomos) copiado');
+
+          setTimeout(() => {
+            if (copyPackLabel) copyPackLabel.textContent = prevLabel;
+            btnCopyBatmanPack.classList.remove('is-copied');
+          }, 2100);
+        });
+      }
+
+      const btnViewCarousel = document.getElementById('btn-view-carousel');
+      const btnViewGrid = document.getElementById('btn-view-grid');
+      const carouselSection = document.getElementById('carousel-section');
+      const gridSection = document.getElementById('grid-section');
+
+      function switchView(mode) {
+        viewMode = mode;
+        const showCarousel = mode === 'carousel';
+
+        if (btnViewCarousel) btnViewCarousel.setAttribute('aria-pressed', showCarousel ? 'true' : 'false');
+        if (btnViewGrid) btnViewGrid.setAttribute('aria-pressed', !showCarousel ? 'true' : 'false');
+
+        if (showCarousel) {
+          if (carouselSection) carouselSection.classList.remove('hidden');
+          if (gridSection) gridSection.classList.add('hidden');
+          updateCarouselGeometry(false);
+        } else {
+          if (carouselSection) carouselSection.classList.add('hidden');
+          if (gridSection) gridSection.classList.remove('hidden');
+        }
+      }
+
+      if (btnViewCarousel) btnViewCarousel.addEventListener('click', () => switchView('carousel'));
+      if (btnViewGrid) btnViewGrid.addEventListener('click', () => switchView('grid'));
+
+      const btnToggleEdit = document.getElementById('btn-toggle-edit');
+      const btnCloseEdit = document.getElementById('btn-close-edit');
+      const btnResetAll = document.getElementById('btn-reset-all');
+      const editBanner = document.getElementById('edit-banner');
+      const editBtnLabel = document.getElementById('edit-btn-label');
+
+      function setEditMode(enabled) {
+        isEditMode = enabled;
+        if (btnToggleEdit) btnToggleEdit.setAttribute('aria-pressed', enabled ? 'true' : 'false');
+
+        if (enabled) {
+          if (editBanner) editBanner.classList.remove('hidden');
+          if (btnResetAll) btnResetAll.classList.remove('hidden');
+          if (editBtnLabel) editBtnLabel.textContent = 'Editando precios / fotos';
+        } else {
+          if (editBanner) editBanner.classList.add('hidden');
+          if (btnResetAll) btnResetAll.classList.add('hidden');
+          if (editBtnLabel) editBtnLabel.textContent = 'Editar precios / fotos';
+        }
+
+        renderCatalog();
+      }
+
+      if (btnToggleEdit) btnToggleEdit.addEventListener('click', () => setEditMode(!isEditMode));
+      if (btnCloseEdit) {
+        btnCloseEdit.addEventListener('click', () => {
+          setEditMode(false);
+          showToast('Cambios guardados');
+        });
+      }
+
+      if (btnResetAll) {
+        btnResetAll.addEventListener('click', () => {
+          overrides = {};
+          clearOverrides();
+          renderCatalog();
+          showToast('Valores originales restaurados');
+        });
+      }
+
+      // =========================================================================
+      // 9. CARD EVENTS & TOAST
+      // =========================================================================
+      function bindCardEvents() {
+        document.querySelectorAll('.btn-copy').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const name = btn.getAttribute('data-copy-name') || '';
+            const price = btn.getAttribute('data-copy-price') || '';
+            const url = btn.getAttribute('data-copy-url') || '';
+            const payload = name + ' (' + price + ') — ' + url;
+            copyToClipboardFallback(payload);
+
+            const span = btn.querySelector('span');
+            const prevText = span ? span.textContent : 'Copiar';
+            if (span) span.textContent = '¡Copiado!';
+            btn.classList.add('is-copied');
+            showToast('Copiado: ' + name);
+
+            setTimeout(() => {
+              if (span) span.textContent = prevText;
+              btn.classList.remove('is-copied');
+            }, 1700);
+          });
+        });
+
+        document.querySelectorAll('[data-edit-price]').forEach((input) => {
+          input.addEventListener('change', (e) => {
+            const id = e.target.getAttribute('data-edit-price');
+            if (!id) return;
+            if (!overrides[id]) overrides[id] = {};
+            overrides[id].price = e.target.value;
+            saveOverrides(overrides);
+            renderCatalog();
+            showToast('Precio actualizado');
+          });
+        });
+
+        document.querySelectorAll('[data-edit-url]').forEach((input) => {
+          input.addEventListener('change', (e) => {
+            const id = e.target.getAttribute('data-edit-url');
+            if (!id) return;
+            if (!overrides[id]) overrides[id] = {};
+            overrides[id].customImage = e.target.value.trim();
+            saveOverrides(overrides);
+            renderCatalog();
+            showToast('Imagen actualizada');
+          });
+        });
+
+        document.querySelectorAll('[data-edit-file]').forEach((fileInput) => {
+          fileInput.addEventListener('change', (e) => {
+            const id = e.target.getAttribute('data-edit-file');
+            const file = e.target.files && e.target.files[0];
+            if (!id || !file) return;
+
+            const reader = new FileReader();
+            reader.onload = function (evt) {
+              const dataUrl = evt.target && evt.target.result;
+              if (typeof dataUrl === 'string') {
+                if (!overrides[id]) overrides[id] = {};
+                overrides[id].customImage = dataUrl;
+                saveOverrides(overrides);
+                renderCatalog();
+                showToast('Fotografía cargada');
+              }
+            };
+            reader.readAsDataURL(file);
+          });
+        });
+
+        document.querySelectorAll('[data-restore-item]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const id = btn.getAttribute('data-restore-item');
+            if (!id || !overrides[id]) return;
+            delete overrides[id].customImage;
+            saveOverrides(overrides);
+            renderCatalog();
+            showToast('Imagen original restaurada');
+          });
+        });
+      }
+
+      let toastTimer = null;
+      function showToast(message) {
+        const toastEl = document.getElementById('toast');
+        const toastText = document.getElementById('toast-text');
+        if (!toastEl || !toastText) return;
+
+        toastText.textContent = message;
+        toastEl.classList.add('is-visible');
+
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.remove('is-visible');
+        }, 2200);
+      }
+
+      window.addEventListener('resize', () => {
+        if (viewMode === 'carousel') {
+          updateCarouselGeometry(false);
+        }
+      });
+
+      // Immediate initialization at end of body
+      renderCatalog();
+    })();
+  </script>
+</body>
+</html>
